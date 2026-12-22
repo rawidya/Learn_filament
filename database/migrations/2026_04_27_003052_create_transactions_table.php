@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('transactions', function (Blueprint $table) {
             $table->id();
-             $table->foreignId('user_id');
+            $table->foreignId('user_id');
             $table->dateTime('data');
             $table->integer('total');
             $table->integer('pay_total');

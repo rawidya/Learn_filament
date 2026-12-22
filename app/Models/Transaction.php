@@ -8,6 +8,11 @@ class Transaction extends Model
 {
     protected $guarded = [];
 
+    protected $casts = [
+        'item_list' => 'array',
+        'date' => 'datetime',
+    ];
+
     public function user()
     {
         return $this->belongsTo(User::class);
@@ -17,6 +22,4 @@ class Transaction extends Model
     {
         return $this->hasMany(TransactionDetail::class);
     }
-
-    
 }

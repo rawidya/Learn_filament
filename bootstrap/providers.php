@@ -1,6 +1,9 @@
 <?php
 
+use App\Providers\AppServiceProvider;
+use App\Providers\Filament\NasigorengPanelProvider;
+
 return [
-    App\Providers\AppServiceProvider::class,
-    App\Providers\Filament\NasigorengPanelProvider::class,
+    AppServiceProvider::class,
+    NasigorengPanelProvider::class,
 ];
