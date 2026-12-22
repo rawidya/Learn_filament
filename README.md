@@ -2,7 +2,7 @@
 
 Aplikasi manajemen toko/kasir berbasis **Laravel 13** dan **Filament v5**. Dibuat untuk mempelajari pembuatan panel admin modern: CRUD kategori, barang, transaksi penjualan dengan keranjang, dan manajemen pengguna.
 
-## ✨ Fitur
+## Fitur
 
 - **Kelola Kategori** — tambah, ubah, hapus kategori barang.
 - **Kelola Barang (Items)** — nama, kategori, harga, stok/qty, dan ikon barang.
@@ -10,7 +10,7 @@ Aplikasi manajemen toko/kasir berbasis **Laravel 13** dan **Filament v5**. Dibua
 - **Riwayat Transaksi** — daftar transaksi beserta detail item yang terjual.
 - **Kelola Pengguna** — manajemen user admin melalui panel Filament.
 
-## 🧰 Teknologi
+## Teknologi
 
 - PHP 8.3+ & Laravel 13
 - Filament v5 (admin panel)
@@ -18,7 +18,7 @@ Aplikasi manajemen toko/kasir berbasis **Laravel 13** dan **Filament v5**. Dibua
 - Tailwind CSS (via Vite)
 - Laravel Boost (AI development tooling, opsional)
 
-## 🗂️ Struktur Penting
+## Struktur Penting
 
 ```
 app/
@@ -31,7 +31,7 @@ app/
 database/migrations/     # Skema categories, items, transactions, transaction_details
 ```
 
-## 🚀 Cara Menjalankan
+## Cara Menjalankan
 
 ```bash
 git clone https://github.com/rawidya/Learn_filament.git
@@ -66,6 +66,6 @@ php artisan serve
 
 Buka panel admin di `http://localhost:8000/admin`.
 
-## 📄 Lisensi
+## Lisensi
 
 Dibuat untuk pembelajaran Laravel & Filament.
